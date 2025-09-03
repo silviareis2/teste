@@ -1,27 +1,54 @@
- body {
+body {
+   margin: 0;
+   font-family: Arial, sans-serif;
+   color: #ce58e3;
+}
+      .navbar {
+         padding: 10px 0;
+
+      }
+      .navbar ul {
+         list-style: none;
+         display: flex;
+         justify-content: center;
+         gap: 40px;
          margin: 0;
-         font-family: Arial, sans-serif;
-         background: #f4f4f4;
-         color: #333;
+         padding: 0;
+      }
+      .navbar a {
+         text-decoration: none;
+         color: #E1BEE7;
+         font-weight: bold;
+         font-size: 1.1em;
+         transition: color 0.2s;
+      }
+      .navbar a:hover {
+         color: #64B5F6;
       }
       header {
          position: fixed;
          top: 0;
          width: 100%;
-         background: #222;
-         color: #fff;
-         padding: 20px 0;
+         height: 50px;
+         background: linear-gradient(90deg, #283593 60%, #512DA8 100%);
+         color: #E1BEE7;
+         padding: 20px 0 0 0;
          text-align: center;
          z-index: 1000;
          box-shadow: 0 2px 4px rgba(0,0,0,0.1);
       }
+      main {
+         margin-top: 80px;
+      }
       .container {
+         border: 1px solid #512DA8;
          max-width: 900px;
          margin: 100px auto 0 auto;
+         margin-top: 10px;
          padding: 20px;
-         background: #fff;
-         border-radius: 8px;
-         box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+         background: #303050;
+         border-radius: 12px;
+         box-shadow: 0 2px 8px #28359344;
       }
       .profile {
          display: flex;
@@ -34,7 +61,8 @@
          height: 120px;
          border-radius: 50%;
          object-fit: cover;
-         border: 3px solid #222;
+         border: 3px solid #512DA8;
+         box-shadow: 0 2px 8px #28359344;
       }
       .profile-info {
          flex: 1;
@@ -51,17 +79,19 @@
          gap: 20px;
       }
       .project-item {
-         background: #f9f9f9;
+         background: #3949AB;
          padding: 15px;
-         border-radius: 6px;
-         box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+         border-radius: 8px;
+         box-shadow: 0 1px 4px #512DA844;
+         border: 1px solid #E1BEE7;
       }
       footer {
-         background: #222;
-         color: #fff;
+         background: #512DA8;
+         color: #E1BEE7;
          text-align: center;
          padding: 20px 0;
          margin-top: 40px;
+         border-top: 2px solid #283593;
       }
       @media (max-width: 600px) {
          .profile {

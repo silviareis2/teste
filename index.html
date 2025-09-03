@@ -1,43 +1,74 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>Meu Portfólio</title>
-  <link rel="stylesheet" href="style.css">
+   <meta name="description" content="Portfólio de Silvia, desenvolvedora web.">
+   <meta name="author" content="Silvia Reis">
+   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
    <header>
-      <h1>Meu Portfólio</h1>
+      <nav class="navbar">
+         <ul>
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+         </ul>
+      </nav>
    </header>
-   <div class="container">
-      <section class="profile">
-         <img src="sua-foto.jpg" alt="Minha Foto">
-         <div class="profile-info">
-            <h2>Seu Nome</h2>
-            <p>Breve descrição sobre você, suas habilidades ou área de atuação.</p>
-         </div>
-      </section>
-      <section class="projects">
-         <h2>Meus Projetos</h2>
-         <div class="project-list">
-            <div class="project-item">
-               <h3>Projeto 1</h3>
-               <p>Descrição breve do projeto 1.</p>
-               <a href="#" target="_blank">Ver mais</a>
+   <main>
+      <div class="container">
+         <section class="profile" id="sobre">
+            <img src="assets/images/silvia.jpg" alt="Foto de Silvia Reis">
+            <div class="profile-info">
+               <h1>Silvia Reis</h1>
+               <p>
+                  Oi! Sou estudante de Desenvolvimento Web pela Softex PE, com foco em Front-End. Tenho aprendido e
+                  praticado bastante HTML, CSS e JavaScript, além de me aventurar com ferramentas modernas como o React.
+                  Gosto de criar interfaces bonitas, funcionais e responsivas. Estou sempre em busca de melhorar minhas
+                  habilidades, participar de projetos legais e crescer na área de tecnologia.
+               </p>
+               </div>
+         </section>
+      </div>
+
+      <div class="container">
+         <section class="projects" id="portfolio">
+            <h2>Meus Projetos</h2>
+            <div class="project-list">
+               <div class="project-item">
+                  <h3>Projeto 1</h3>
+                  <p>Descrição breve do projeto 1.</p>
+                  <a href="#" target="_blank">Ver mais</a>
+               </div>
+               <div class="project-item">
+                  <h3>Projeto 2</h3>
+                  <p>Descrição breve do projeto 2.</p>
+                  <a href="#" target="_blank">Ver mais</a>
+               </div>
+               <!-- Adicione mais projetos aqui -->
             </div>
-            <div class="project-item">
-               <h3>Projeto 2</h3>
-               <p>Descrição breve do projeto 2.</p>
-               <a href="#" target="_blank">Ver mais</a>
-            </div>
-            <!-- Adicione mais projetos aqui -->
-         </div>
-      </section>
-   </div>
+         </section>
+      </div>
+
+      <div class="container">
+         <section class="contact" id="contato">
+            <h2>Contato</h2>
+            <p>Email: seu.email@exemplo.com</p>
+            <p>Telefone: (99) 99999-9999</p>
+         </section>
+      </div>
+   </main>
    <footer>
-      <p>Seu Nome &mdash; seu.email@exemplo.com &mdash; (99) 99999-9999</p>
       <p>© 2024 Todos os direitos reservados.</p>
+      <address>
+         <p>Silvia Reis | Marambaia - Belém/PA</p>
+      </address>
    </footer>
 </body>
+
 </html>
